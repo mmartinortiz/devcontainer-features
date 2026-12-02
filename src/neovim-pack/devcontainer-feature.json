@@ -1,6 +1,6 @@
 {
   "id": "neovim-pack",
-  "version": "1.10.6",
+  "version": "1.10.7",
   "name": "Neovim Pack",
   "description": "Install Neovim, ripgrep, delta, fzf, ast-grep, lazygit, and fd from GitHub releases, with optional pip and Node.js",
   "documentationURL": "https://github.com/mmartinortiz/devcontainer-features/tree/main/src/neovim-pack",
@@ -22,7 +22,7 @@
         "v0.73.1",
         "v0.57.0"
       ],
-      "default": "v0.74.5",
+      "default": "v0.75.0",
       "description": "fzf version"
     },
     "astGrepVersion": {
@@ -32,7 +32,7 @@
         "0.38.1",
         "0.35.0"
       ],
-      "default": "0.51.0",
+      "default": "0.51.3",
       "description": "ast-grep (sg) version"
     },
     "ripgrepVersion": {
@@ -42,7 +42,7 @@
         "15.1.0",
         "14.1.0"
       ],
-      "default": "15.2.0",
+      "default": "16.0.0",
       "description": "ripgrep (rg) version"
     },
     "deltaVersion": {
@@ -52,7 +52,7 @@
         "0.19.2",
         "0.18.0"
       ],
-      "default": "0.20.1",
+      "default": "0.22.0",
       "description": "delta version"
     },
     "lazygitVersion": {
@@ -62,7 +62,7 @@
         "v0.62.2",
         "v0.61.0"
       ],
-      "default": "v0.66.2",
+      "default": "v0.66.3",
       "description": "lazygit version"
     },
     "fdVersion": {
@@ -72,7 +72,7 @@
         "v10.4.2",
         "v10.2.0"
       ],
-      "default": "v10.5.0",
+      "default": "v10.5.2",
       "description": "fd version"
     },
     "installPip": {
